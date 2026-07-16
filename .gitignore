@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+my_redis_server
+
+# Database dump
+dump.my_rdb
+
+# Object & dependency files
+*.o
+*.d
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
