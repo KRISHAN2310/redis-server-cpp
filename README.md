@@ -38,38 +38,8 @@ This project demonstrates practical concepts in **systems programming**, **netwo
 
 # 🏗 System Architecture
 
-```text
-                 +----------------------+
-                 |      redis-cli       |
-                 +----------+-----------+
-                            |
-                            | TCP
-                            |
-                 +----------v-----------+
-                 |     RedisServer      |
-                 +----------+-----------+
-                            |
-                            |
-                 +----------v-----------+
-                 | RedisCommandHandler  |
-                 +----------+-----------+
-                            |
-                            |
-                 +----------v-----------+
-                 |    RedisDatabase     |
-                 +----------+-----------+
-                            |
-        +-------------------+-------------------+
-        |                   |                   |
-        v                   v                   v
-   String Store        List Store         Hash Store
-                            |
-                            |
-                            v
-                  Persistence (dump.my_rdb)
-```
 
----
+![System Architecture](system_architecture.png)
 
 # 📂 Project Structure
 
