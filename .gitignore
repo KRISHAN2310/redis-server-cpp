@@ -1,0 +1,53 @@
+
+# Build outputs
+build/
+cmake-build-*/
+my_redis_server
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.generated
+
+# Object and binary files
+*.o
+*.obj
+*.a
+*.so
+*.d
+*.exe
+*.out
+
+# Runtime data and persistence
+run/
+dump.my_rdb
+wal.log
+snapshot.rdb
+snapshot.rdb.tmp
+*.pid
+*.log
+
+# Test and benchmark output
+coverage/
+*.profraw
+*.gcda
+*.gcno
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Accidental empty test artifact
+/ctest

@@ -1,0 +1,32 @@
+services:
+  node1:
+    build: .
+    command: ["6379"]
+    environment: &cluster
+      KV_NODE_ID: node1
+      KV_NODES: node1@node1:6379,node2@node2:6379,node3@node3:6379
+      KV_REPLICATION_FACTOR: 2
+      KV_VNODES: 128
+      KV_DATA_DIR: /data
+    volumes: ["node1-data:/data"]
+    ports: ["6379:6379"]
+  node2:
+    build: .
+    command: ["6379"]
+    environment:
+      <<: *cluster
+      KV_NODE_ID: node2
+    volumes: ["node2-data:/data"]
+    ports: ["6380:6379"]
+  node3:
+    build: .
+    command: ["6379"]
+    environment:
+      <<: *cluster
+      KV_NODE_ID: node3
+    volumes: ["node3-data:/data"]
+    ports: ["6381:6379"]
+volumes:
+  node1-data:
+  node2-data:
+  node3-data:
